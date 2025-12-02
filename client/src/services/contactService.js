@@ -1,6 +1,7 @@
 import { getAuthHeader } from "./authService";
 
-const API_URL = "http://localhost:5001/api/contacts";
+const API_URL = "https://comp229-web-app-dev-assmt4.onrender.com/api/auth/";
+
 
 // GET all contacts
 export async function getContacts() {

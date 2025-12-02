@@ -1,6 +1,6 @@
 import { getAuthHeader } from "./authService";
 
-const API_URL = "http://localhost:5001/api/projects";
+const API_URL = "https://comp229-web-app-dev-assmt4.onrender.com/api/auth/";
 
 // GET all projects
 export async function getProjects() {

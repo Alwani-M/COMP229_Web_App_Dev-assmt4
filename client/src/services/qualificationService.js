@@ -1,7 +1,7 @@
 // client/src/services/qualificationService.js
 import { getAuthHeader } from "./authService";
 
-const API_URL = "http://localhost:5001/api/qualifications";
+const API_URL = "https://comp229-web-app-dev-assmt4.onrender.com/api/auth/";
 
 // GET all qualifications
 export async function getQualifications() {

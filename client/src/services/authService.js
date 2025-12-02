@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5001/api/auth/";
+const API_URL = "https://comp229-web-app-dev-assmt4.onrender.com/api/auth/";
 
 // Attach JWT token to protected requests
 export function getAuthHeader() {
